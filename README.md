@@ -1,5 +1,7 @@
 # Multi-View Learning
 
+A sample may have several descriptions, such as an image and a caption. Some methods use paired views only during training. Others combine them at prediction time or must work when a view is missing.
+
 ## Overview
 
 - **A Survey on Multi-view Learning** - Organizes learning from multiple descriptions of the same objects into co-training, multiple kernel learning, and shared subspaces; distinguishes agreement from complementary information. [Xu et al. 2013](<https://arxiv.org/abs/1304.5634> "A Survey on Multi-view Learning; arXiv").
